@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cálculos de Multiplicação e Divisão</title>
+    <!-- Incluindo a biblioteca SweetAlert2 via CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11.4.20/dist/sweetalert2.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        input, select {
+            margin: 10px;
+            padding: 5px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Cálculo de Multiplicação e Divisão</h1>
+    
+    <label for="num1">Digite o primeiro número:</label>
+    <input type="number" id="num1" required><br>
+
+    <label for="num2">Digite o segundo número:</label>
+    <input type="number" id="num2" required><br>
+
+    <label for="operacao">Escolha a operação:</label>
+    <select id="operacao">
+        <option value="multiplicar">Multiplicar</option>
+        <option value="dividir">Dividir</option>
+    </select><br>
+
+    <button onclick="realizarCalculo()">Calcular</button>
+
+    <div id="resultado"></div>
+
+    <!-- Incluindo o arquivo Java
